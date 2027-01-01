@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sign Up | LuxeLoop</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f8f3f0;
+        }
+
+        .signup-container {
+            min-height: 85vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 20px;
+        }
+
+        .signup-box {
+            width: 100%;
+            max-width: 430px;
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+        }
+
+        .signup-box h1 {
+            text-align: center;
+            color: #8b5e5e;
+            margin-bottom: 10px;
+        }
+
+        .signup-subtitle {
+            text-align: center;
+            color: #777;
+            margin-bottom: 28px;
+        }
+
+        .signup-form label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #444;
+        }
+
+        .signup-form input {
+            width: 100%;
+            padding: 13px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            margin-bottom: 18px;
+            box-sizing: border-box;
+            font-size: 15px;
+        }
+
+        .signup-btn {
+            width: 100%;
+            padding: 14px;
+            background: #8b5e5e;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .signup-btn:hover {
+            background: #704848;
+        }
+
+        .login-link {
+            text-align: center;
+            margin-top: 22px;
+            color: #666;
+        }
+
+        .login-link a,
+        .back-home a {
+            color: #9b6b6b;
+            text-decoration: none;
+        }
+
+        .back-home {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .signup-message {
+            text-align: center;
+            margin-top: 15px;
+            font-size: 14px;
+        }
+
+        @media (max-width: 480px) {
+            .signup-box {
+                padding: 25px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="logo">
+            <a href="index.html">LUXE<span>LOOP</span></a>
+            <small>FASHION REDEFINED</small>
+        </div>
+
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search outfits, brands, designers...">
+            <button id="searchBtn" aria-label="Search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+        </div>
+
+        <div class="header-icons">
+            <a href="pages/login.html" aria-label="Account">
+                <i class="fa-regular fa-user"></i>
+            </a>
+            <a href="pages/wishlist.html" aria-label="Wishlist">
+                 <i class="fa-regular fa-heart"></i>
+            </a>
+
+            <a href="pages/cart.html" aria-label="Shopping bag">
+                 <i class="fa-solid fa-bag-shopping"></i>
+            </a>
+        </div>
+
+    </header>
+  
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a class="active" href="index.html">HOME</a></li>
+            <li><a href="#rent">RENT</a></li>
+            <li><a href="#resell">RESELL</a></li>
+            <li><a href="#categories">CATEGORIES</a></li>
+            <li><a href="#trending">TRENDING</a></li>
+            <li><a href="#how-it-works">HOW IT WORKS</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+            <li><a href="pages/login.html">LOGIN</a></li>
+        </ul>
+
+    </nav>
+
+
+    <!-- SIGN UP SECTION -->
+    <section class="signup-container">
+
+        <div class="signup-box">
+
+            <h1>Create Account</h1>
+
+            <p class="signup-subtitle">
+                Join LuxeLoop and discover fashion your way.
+            </p>
+
+            <form class="signup-form" id="signupForm">
+
+                <label for="fullName">Full Name</label>
+                <input type="text"
+                       id="fullName"
+                       placeholder="Enter your full name"
+                       required>
+
+                <label for="email">Email Address</label>
+                <input type="email"
+                       id="email"
+                       placeholder="Enter your email"
+                       required>
+
+                <label for="phone">Phone Number</label>
+                <input type="tel"
+                       id="phone"
+                       placeholder="Enter your phone number"
+                       required>
+
+                <label for="password">Create Password</label>
+                <input type="password"
+                       id="password"
+                       placeholder="Create a password"
+                       minlength="8"
+                       required>
+
+                <label for="confirmPassword">Confirm Password</label>
+                <input type="password"
+                       id="confirmPassword"
+                       placeholder="Confirm your password"
+                       minlength="8"
+                       required>
+
+                <button type="submit" class="signup-btn">
+                    CREATE ACCOUNT
+                </button>
+
+                <p class="signup-message" id="signupMessage"></p>
+
+            </form>
+
+            <div class="login-link">
+                Already have an account?
+                <a href="login.html">Login</a>
+            </div>
+
+            <div class="back-home">
+                <a href="../index.html">
+                    <i class="fa-solid fa-arrow-left"></i>
+                    Back to Home
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- JAVASCRIPT -->
+    <script>
+        const signupForm = document.getElementById("signupForm");
+        const signupMessage = document.getElementById("signupMessage");
+
+        signupForm.addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            const password = document.getElementById("password").value;
+            const confirmPassword = document.getElementById("confirmPassword").value;
+
+            if (password !== confirmPassword) {
+                signupMessage.style.color = "red";
+                signupMessage.textContent = "Passwords do not match!";
+                return;
+            }
+
+            signupMessage.style.color = "#8b5e5e";
+            signupMessage.textContent =
+                "Your form is complete! Connect a backend to create your account.";
+
+            signupForm.reset();
+        });
+    </script>
+
+</body>
+</html>

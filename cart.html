@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Shopping Bag | LuxeLoop</title>  
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .wishlist-page {
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .wishlist-page i {
+            font-size: 55px;
+            color: #9b6b6b;
+            margin-bottom: 20px;
+        }
+
+        .wishlist-page h1 {
+            color: #8b5e5e;
+        }
+
+        .wishlist-page a {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 13px 25px;
+            background: #8b5e5e;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="logo">
+            <a href="index.html">LUXE<span>LOOP</span></a>
+            <small>FASHION REDEFINED</small>
+        </div>
+
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search outfits, brands, designers...">
+            <button id="searchBtn" aria-label="Search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+        </div>
+
+        <div class="header-icons">
+            <a href="pages/login.html" aria-label="Account">
+                <i class="fa-regular fa-user"></i>
+            </a>
+            <a href="pages/wishlist.html" aria-label="Wishlist">
+                 <i class="fa-regular fa-heart"></i>
+            </a>
+
+            <a href="pages/cart.html" aria-label="Shopping bag">
+                 <i class="fa-solid fa-bag-shopping"></i>
+            </a>
+        </div>
+
+    </header>
+  
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a class="active" href="index.html">HOME</a></li>
+            <li><a href="#rent">RENT</a></li>
+            <li><a href="#resell">RESELL</a></li>
+            <li><a href="#categories">CATEGORIES</a></li>
+            <li><a href="#trending">TRENDING</a></li>
+            <li><a href="#how-it-works">HOW IT WORKS</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+            <li><a href="pages/login.html">LOGIN</a></li>
+        </ul>
+
+    </nav>
+    
+    <section class="wishlist-page">
+        <i class="fa-regular fa-heart"></i>
+        <h1>My Wishlist</h1>
+        <p>Your favourite outfits will appear here.</p>
+        <a href="categories.html">Explore Collections</a>
+    </section>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</body>
+</html>

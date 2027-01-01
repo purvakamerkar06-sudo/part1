@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LuxeLoop | Fashion Rental & Resale</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ANNOUNCEMENT BAR -->
+    <div class="announcement-bar">
+        <p>✨ DISCOVER YOUR STYLE — RENT, RESELL & REPEAT</p>
+    </div>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="logo">
+            <a href="index.html">LUXE<span>LOOP</span></a>
+            <small>FASHION REDEFINED</small>
+        </div>
+
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search outfits, brands, designers...">
+            <button id="searchBtn" aria-label="Search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+        </div>
+
+        <div class="header-icons">
+            <a href="pages/login.html" aria-label="Account">
+                <i class="fa-regular fa-user"></i>
+            </a>
+            <a href="pages/wishlist.html" aria-label="Wishlist">
+                 <i class="fa-regular fa-heart"></i>
+            </a>
+
+            <a href="pages/cart.html" aria-label="Shopping bag">
+                 <i class="fa-solid fa-bag-shopping"></i>
+            </a>
+        </div>
+
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a class="active" href="index.html">HOME</a></li>
+            <li><a href="#rent">RENT</a></li>
+            <li><a href="#resell">RESELL</a></li>
+            <li><a href="#categories">CATEGORIES</a></li>
+            <li><a href="#trending">TRENDING</a></li>
+            <li><a href="#how-it-works">HOW IT WORKS</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+            <li><a href="pages/login.html">LOGIN</a></li>
+        </ul>
+
+    </nav>
+
+    
+<!-- HERO FULL-WIDTH SLIDER -->
+<section class="hero" id="home">
+
+    <div class="hero-slider">
+
+        <div class="hero-slide active">
+            <img src="images/hero1.jpg" alt="LuxeLoop Luxury Fashion">
+            <div class="hero-content">
+                <p>THE FUTURE OF FASHION IS CIRCULAR</p>
+                <h1>Wear Luxury.<br>Live Sustainably.</h1>
+                <p>Discover extraordinary fashion without the extraordinary price.</p>
+                <a href="pages/rent.html" class="hero-btn">EXPLORE RENTALS</a>
+                <a href="pages/resell.html" class="hero-btn secondary">SELL YOUR STYLE</a>
+            </div>
+        </div>
+
+        <div class="hero-slide">
+            <img src="images/hero2.jpg" alt="Designer fashion">
+            <div class="hero-content">
+                <p>FASHION, REIMAGINED</p>
+                <h1>Discover Your<br>Next Statement.</h1>
+                <p>Find extraordinary outfits for every occasion.</p>
+                <a href="pages/rent.html" class="hero-btn">EXPLORE COLLECTION</a>
+            </div>
+        </div>
+
+        <div class="hero-slide">
+            <img src="images/hero3.jpg" alt="Contemporary fashion">
+            <div class="hero-content">
+                <p>STYLE THAT CIRCULATES</p>
+                <h1>More Style.<br>Less Waste.</h1>
+                <p>Give beautiful fashion a second life.</p>
+                <a href="pages/resell.html" class="hero-btn">SELL YOUR STYLE</a>
+            </div>
+        </div>
+
+        <button class="slider-arrow prev" onclick="changeSlide(-1)">&#10094;</button>
+        <button class="slider-arrow next" onclick="changeSlide(1)">&#10095;</button>
+
+        <div class="slider-dots">
+            <span class="dot active" onclick="currentSlide(0)"></span>
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+        </div>
+
+    </div>
+</section>
+
+
+    <!-- BENEFITS -->
+    <section class="benefits">
+
+        <div class="benefit-item">
+            <i class="fa-solid fa-shirt"></i>
+            <div>
+                <h3>Rent Luxury</h3>
+                <p>Wear more. Own less.</p>
+            </div>
+        </div>
+
+        <div class="benefit-item">
+            <i class="fa-solid fa-recycle"></i>
+            <div>
+                <h3>Resell Fashion</h3>
+                <p>Give clothes a second life.</p>
+            </div>
+        </div>
+
+        <div class="benefit-item">
+            <i class="fa-solid fa-gem"></i>
+            <div>
+                <h3>Premium Brands</h3>
+                <p>Discover exclusive styles.</p>
+            </div>
+        </div>
+
+        <div class="benefit-item">
+            <i class="fa-solid fa-heart"></i>
+            <div>
+                <h3>Sustainable Style</h3>
+                <p>Fashion with a purpose.</p>
+            </div>
+        </div>
+
+    </section>
+
+  
+    <!-- SHOP BY CATEGORY -->
+<section class="categories section-padding" id="categories">
+
+    <div class="section-heading">
+        <p class="section-subtitle">EXPLORE YOUR STYLE</p>
+        <h2>Shop By Categories</h2>
+        <p>Find the perfect look for every occasion.</p>
+    </div>
+
+    <div class="category-grid">
+
+        <!-- CATEGORY 1 -->
+        <a href="pages/categories.html" class="category-card">
+            <img src="images/luxeloop-dress-w700.webp"
+            alt="Elegant yellow polka dot dress">
+            <div class="category-overlay">
+                <h3>Dresses</h3>
+                <span>EXPLORE COLLECTION</span>
+            </div>
+        </a>
+
+        <!-- CATEGORY 2 -->
+        <a href="pages/categories.html" class="category-card">
+    <img src="images/black-top.webp"
+         alt="Black elegant top with white skirt">
+
+    <div class="category-overlay">
+        <h3>Tops</h3>
+        <span>EXPLORE COLLECTION</span>
+    </div>
+</a>
+         <!-- CATEGORY 3 -->
+        <a href="pages/categories.html" class="category-card">
+    <img src="images/blue%20lehenga.jpg" alt="Blue Lehenga">
+
+    <div class="category-overlay">
+        <h3>Ethnic Wear</h3>
+        <span>EXPLORE COLLECTION</span>
+    </div>
+</a>
+
+        <!-- CATEGORY 4 -->
+<a href="pages/categories.html" class="category-card">
+    <img src="images/co%20ord%20sets.webp"
+         alt="Grey co-ord set with black lace detailing">
+
+    <div class="category-overlay">
+        <h3>Co-ord Sets</h3>
+        <span>EXPLORE COLLECTION</span>
+    </div>
+</a>
+        <!-- CATEGORY 5 -->
+        <a href="pages/categories.html" class="category-card">
+    <img src="../images/patchwork%20pants.webp"
+                         alt="Patchwork Straight Leg Pants">
+
+    <div class="category-overlay">
+        <h3>Bottoms</h3>
+        <span>EXPLORE COLLECTION</span>
+    </div>
+</a>
+
+        <!-- CATEGORY 6 -->
+       <a href="pages/categories.html" class="category-card">
+    <img src="images/party%20wear.webp"
+         alt="Green sequin party dress">
+
+    <div class="category-overlay">
+        <h3>Party Wear</h3>
+        <span>EXPLORE COLLECTION</span>
+    </div>
+</a>       
+       
+        <!-- CATEGORY 7 - JACKETS -->
+<a href="pages/categories.html#jackets" class="category-card">
+    <img src="images/v-neck%20jacket.webp"
+         alt="Stylish V-Neck Faux Leather Jacket">
+
+    <div class="category-overlay">
+        <h3>Jackets</h3>
+        <span>EXPLORE COLLECTION</span>
+    </div>
+</a>
+
+
+<!-- CATEGORY 8 - SHIRTS -->
+<a href="pages/categories.html#shirts" class="category-card">
+    <img src="images/textured%20shirt.webp"
+         alt="Elegant Textured Formal Shirt">
+
+    <div class="category-overlay">
+        <h3>Shirts</h3>
+        <span>EXPLORE COLLECTION</span>
+    </div>
+</a>
+           
+    </div>
+
+</section>
+
+    <!-- RENT SECTION -->
+    <section class="rent-section section-padding" id="rent">
+
+        <div class="section-heading">
+            <p class="section-subtitle">LOOK EXPENSIVE, SPEND SMART</p>
+            <h2>Rent Your Dream Look</h2>
+            <p>Luxury outfits for every special moment.</p>
+        </div>
+
+        <div class="product-grid">
+
+            <!-- PRODUCT 1 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/luxeloop-dress-w700.webp"
+            alt="Elegant yellow polka dot dress">
+                    <span class="product-tag">POPULAR</span>
+
+                    <button class="wishlist-btn" aria-label="Add to wishlist">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+                </div>
+
+                <div class="product-info">
+                    <p class="product-category">WOMEN · EVENING WEAR</p>
+                    <h3>Elegant Evening Dress</h3>
+                    <p class="product-price">₹1,499 <span>/ 3 days</span></p>
+
+                    <a href="pages/rent.html" class="product-btn">RENT NOW</a>
+                </div>
+            </div>
+
+            
+<!-- PRODUCT 2 -->
+<div class="product-card">
+    <div class="product-image">
+        <img src="images/black%20jacket.webp" alt="Black designer jacket">
+        <span class="product-tag">NEW</span>
+
+        <button class="wishlist-btn" aria-label="Add to wishlist">
+            <i class="fa-regular fa-heart"></i>
+        </button>
+    </div>
+
+    <div class="product-info">
+        <p class="product-category">WOMEN · DESIGNER WEAR</p>
+        <h3>Classic Designer Jacket</h3>
+        <p class="product-price">₹2,499 <span>/ 3 days</span></p>
+
+        <a href="pages/rent.html" class="product-btn">RENT NOW</a>
+    </div>
+</div>
+
+
+<!-- PRODUCT 3 -->
+<div class="product-card">
+    <div class="product-image">
+        <img src="images/luxury%20party%20outfits.webp" alt="Luxury black evening outfit">
+
+        <button class="wishlist-btn" aria-label="Add to wishlist">
+            <i class="fa-regular fa-heart"></i>
+        </button>
+    </div>
+
+    <div class="product-info">
+        <p class="product-category">WOMEN · PARTY WEAR</p>
+        <h3>Luxury Party Outfit</h3>
+        <p class="product-price">₹1,799 <span>/ 3 days</span></p>
+
+        <a href="pages/rent.html" class="product-btn">RENT NOW</a>
+    </div>
+</div>
+
+
+<!-- PRODUCT 4 -->
+<div class="product-card">
+    <div class="product-image">
+        <img src="images/formal%20shirt.jpg" alt="Blue formal striped shirt">
+        <span class="product-tag">TRENDING</span>
+
+        <button class="wishlist-btn" aria-label="Add to wishlist">
+            <i class="fa-regular fa-heart"></i>
+        </button>
+    </div>
+
+    <div class="product-info">
+        <p class="product-category">WOMEN · FORMAL WEAR</p>
+        <h3>Premium Formal Shirt</h3>
+        <p class="product-price">₹999 <span>/ 3 days</span></p>
+
+        <a href="pages/rent.html" class="product-btn">RENT NOW</a>
+    </div>
+</div>
+
+</div>
+
+<div class="view-all-container">
+    <a href="pages/rent.html" class="view-all-btn">
+        VIEW ALL RENTALS
+    </a>
+</div>
+
+</section>
+
+    <!-- RESELL BANNER -->
+    <section class="resell-banner" id="resell">
+
+        <div class="resell-image">
+            <img src="./images/luxeloop-hero-900x600.webp"
+     alt="LuxeLoop Fashion">
+        </div>
+
+        <div class="resell-content">
+            <p class="section-subtitle">YOUR WARDROBE HAS VALUE</p>
+
+            <h2>Love It. Wear It.<br>Resell It.</h2>
+
+            <p>
+                Give your pre-loved outfits a new home.
+                Turn your unused fashion pieces into something valuable.
+            </p>
+
+            <a href="pages/resell.html" class="start-selling-btn">
+    START SELLING
+</a>
+        </div>
+
+    </section>
+
+    <!-- TRENDING SECTION -->
+    <section class="trending-section section-padding" id="trending">
+
+        <div class="section-heading">
+            <p class="section-subtitle">WHAT'S IN STYLE</p>
+            <h2>Trending This Season</h2>
+            <p>Discover fashion everyone is talking about.</p>
+        </div>
+
+        <div class="trending-grid">
+
+            <div class="trend-card">
+                <img src="../images/black%20halter%20neck%20top.webp" alt="Black Halter Neck Top">
+                <h3>Street Style</h3>
+                <a href="pages/trending.html#street-style">
+    DISCOVER MORE →
+</a>
+            </div>
+
+            <div class="trend-card">
+                <img src="../images/blush%20pink%20sequin%20saree.png" alt="Blush Pink Sequin Saree">
+                <h3>Luxury Looks</h3>
+                <a href="pages/trending.html#luxury-looks">
+    DISCOVER MORE →
+</a>
+            </div>
+
+            <div class="trend-card">
+                <img src="../images/v-neck%20co-ord%20set.webp" alt="Grey V-Neck Co-ord Set">
+                <h3>Minimal Fashion</h3>
+                <a href="pages/trending.html#minimal-fashion">
+    DISCOVER MORE →
+</a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="how-section section-padding" id="how-it-works">
+
+        <div class="section-heading">
+            <p class="section-subtitle">SIMPLE. SMART. STYLISH.</p>
+            <h2>How LuxeLoop Works</h2>
+        </div>
+
+        <div class="steps-grid">
+
+            <div class="step-card">
+                <span>01</span>
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <h3>Discover</h3>
+                <p>Browse exclusive fashion collections.</p>
+            </div>
+
+            <div class="step-card">
+                <span>02</span>
+                <i class="fa-solid fa-calendar-check"></i>
+                <h3>Choose</h3>
+                <p>Select your outfit and rental duration.</p>
+            </div>
+
+            <div class="step-card">
+                <span>03</span>
+                <i class="fa-solid fa-truck-fast"></i>
+                <h3>Enjoy</h3>
+                <p>Get your outfit and enjoy your look.</p>
+            </div>
+
+            <div class="step-card">
+                <span>04</span>
+                <i class="fa-solid fa-recycle"></i>
+                <h3>Repeat</h3>
+                <p>Return, resell and keep fashion circular.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter" id="newsletter">
+
+        <p class="section-subtitle">STAY IN THE LOOP</p>
+        <h2>Fashion Updates, Delivered.</h2>
+        <p>Subscribe for new arrivals, exclusive offers and style inspiration.</p>
+
+        <form id="newsletterForm">
+            <input type="email" placeholder="Enter your email address" required>
+            <button type="submit">SUBSCRIBE</button>
+        </form>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer" id="contact">
+
+        <div class="footer-grid">
+
+            <div class="footer-about">
+                <div class="logo footer-logo">
+                    <a href="index.html">LUXE<span>LOOP</span></a>
+                    <small>FASHION REDEFINED</small>
+                </div>
+
+                <p>
+                    Redefining fashion through rental and resale.
+                    Wear what you love, share what you own.
+                </p>
+
+                <div class="social-icons">
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+                </div>
+            </div>
+
+            <div>
+                <h3>EXPLORE</h3>
+                <a href="pages/rent.html">Rent Fashion</a>
+                <a href="pages/resell.html">Resell Fashion</a>
+                <a href="#categories">Categories</a>
+                <a href="#trending">Trending</a>
+            </div>
+
+            <div>
+                <h3>MY ACCOUNT</h3>
+                <a href="pages/login.html">Login</a>
+                <a href="pages/signup.html">Sign Up</a>
+                <a href="pages/wishlist.html">Wishlist</a>
+                <a href="pages/cart.html">My Bookings</a>
+                <a href="pages/cart.html">My Orders</a>
+            </div>
+
+            <div class="footer-links">
+    <h3>HELP & SUPPORT</h3>
+
+    <a href="pages/contact.html">Contact Us</a>
+    <a href="index.html#how-it-works">How It Works</a>
+    <a href="pages/faqs.html">FAQs</a>
+    <a href="pages/privacy-policy.html">Privacy Policy</a>
+    <a href="pages/terms.html">Terms & Conditions</a>
+</div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 LuxeLoop. All Rights Reserved.</p>
+            <p>Fashion. Reimagined. Responsibly.</p>
+        </div>
+
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>

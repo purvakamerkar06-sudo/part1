@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Product Details | LuxeLoop</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="announcement-bar">
+        DISCOVER YOUR NEXT FAVOURITE LOOK
+    </div>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="logo">
+            <a href="index.html">LUXE<span>LOOP</span></a>
+            <small>FASHION REDEFINED</small>
+        </div>
+
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search outfits, brands, designers...">
+            <button id="searchBtn" aria-label="Search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+        </div>
+
+        <div class="header-icons">
+            <a href="pages/login.html" aria-label="Account">
+                <i class="fa-regular fa-user"></i>
+            </a>
+            <a href="pages/wishlist.html" aria-label="Wishlist">
+                 <i class="fa-regular fa-heart"></i>
+            </a>
+
+            <a href="pages/cart.html" aria-label="Shopping bag">
+                 <i class="fa-solid fa-bag-shopping"></i>
+            </a>
+        </div>
+
+    </header>
+  
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a class="active" href="index.html">HOME</a></li>
+            <li><a href="#rent">RENT</a></li>
+            <li><a href="#resell">RESELL</a></li>
+            <li><a href="#categories">CATEGORIES</a></li>
+            <li><a href="#trending">TRENDING</a></li>
+            <li><a href="#how-it-works">HOW IT WORKS</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+            <li><a href="pages/login.html">LOGIN</a></li>
+        </ul>
+
+    </nav>
+
+
+    <!-- PRODUCT DETAILS -->
+
+    <section class="product-detail-section">
+
+        <div class="product-detail-container">
+
+            <!-- LEFT: PRODUCT IMAGES -->
+
+            <div class="detail-gallery">
+
+                <div class="detail-thumbnails">
+
+                    <img id="thumbnail1"
+                         class="active-thumbnail"
+                         alt="Product view">
+
+                    <img id="thumbnail2"
+                         alt="Product view">
+
+                    <img id="thumbnail3"
+                         alt="Product view">
+
+                </div>
+
+                <div class="detail-main-image">
+
+                    <img id="mainProductImage"
+                         src=""
+                         alt="Product image">
+
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT: PRODUCT INFORMATION -->
+
+            <div class="detail-information">
+
+                <p class="detail-category" id="productCategory"></p>
+
+                <h1 id="productName"></h1>
+
+                <p class="detail-reviews">
+                    <i class="fa-solid fa-star"></i>
+                    4.8 | LuxeLoop Collection
+                </p>
+
+                <h2 class="detail-price">
+                    ₹<span id="productPrice"></span>
+                    <small>/ day</small>
+                </h2>
+
+                <p class="tax-info">
+                    Inclusive of all applicable taxes
+                </p>
+
+                <div class="detail-offer">
+                    <i class="fa-solid fa-tag"></i>
+                    Discover your next favourite look with LuxeLoop.
+                </div>
+
+
+                <!-- COLOUR SELECTION -->
+
+                <div class="detail-option">
+
+                    <h3>
+                        COLOUR:
+                        <span id="selectedColorText"></span>
+                    </h3>
+
+                    <div class="color-options" id="colorOptions"></div>
+
+                </div>
+
+
+                <!-- SIZE SELECTION -->
+
+                <div class="detail-option">
+
+                    <div class="size-heading">
+
+                        <h3>SIZE</h3>
+
+                        <span>SIZE GUIDE & MODEL INFO</span>
+
+                    </div>
+
+                    <div class="size-options">
+
+                        <button type="button" data-size="S">S</button>
+                        <button type="button" data-size="M">M</button>
+                        <button type="button" data-size="L">L</button>
+                        <button type="button" data-size="XL">XL</button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SIZE HELP -->
+
+                <div class="size-help">
+                    <i class="fa-solid fa-ruler"></i>
+                    Need a size recommendation?
+                    <i class="fa-solid fa-chevron-right"></i>
+                </div>
+
+
+                <!-- ADD TO BAG -->
+
+                <div class="detail-buttons">
+
+                    <button id="addToBagBtn" class="detail-add-btn">
+                        ADD TO BAG
+                    </button>
+
+                    <button class="detail-wishlist-btn"
+                            id="wishlistBtn"
+                            aria-label="Add to wishlist">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+
+                <p id="detailMessage" aria-live="polite"></p>
+
+
+                <!-- DELIVERY INFORMATION -->
+
+                <div class="delivery-information">
+
+                    <p>
+                        <i class="fa-solid fa-bolt"></i>
+                        <strong>Fast Delivery:</strong>
+                        Delivery options depend on your location.
+                    </p>
+
+                    <p>
+                        <i class="fa-solid fa-truck"></i>
+                        <strong>Standard Delivery:</strong>
+                        Delivery details will be confirmed with your order.
+                    </p>
+
+                    <p>
+                        <i class="fa-solid fa-rotate-left"></i>
+                        Easy return according to our return policy.
+                    </p>
+
+                    <p>
+                        <i class="fa-solid fa-credit-card"></i>
+                        Secure payment options available.
+                    </p>
+
+                </div>
+
+
+                <!-- ABOUT PRODUCT -->
+
+                <div class="about-product">
+
+                    <button class="about-product-heading"
+                            id="aboutToggle">
+
+                        <span>
+                            <i class="fa-solid fa-shirt"></i>
+                            ABOUT THIS PRODUCT
+                        </span>
+
+                        <i class="fa-solid fa-chevron-down"></i>
+
+                    </button>
+
+                    <div class="about-product-content"
+                         id="aboutContent">
+
+                        <p>
+                            <span>Category</span>
+                            <strong id="aboutCategory"></strong>
+                        </p>
+
+                        <p>
+                            <span>Material</span>
+                            <strong id="aboutMaterial"></strong>
+                        </p>
+
+                        <p>
+                            <span>Fit Type</span>
+                            <strong id="aboutFit"></strong>
+                        </p>
+
+                        <p>
+                            <span>Sleeve Length</span>
+                            <strong id="aboutSleeve"></strong>
+                        </p>
+
+                        <p>
+                            <span>Quantity</span>
+                            <strong>1 Piece</strong>
+                        </p>
+
+                        <div class="about-description">
+                            <strong>Product Description</strong>
+                            <p id="aboutDescription"></p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer" id="contact">
+
+        <div class="footer-grid">
+
+            <div class="footer-about">
+                <div class="logo footer-logo">
+                    <a href="index.html">LUXE<span>LOOP</span></a>
+                    <small>FASHION REDEFINED</small>
+                </div>
+
+                <p>
+                    Redefining fashion through rental and resale.
+                    Wear what you love, share what you own.
+                </p>
+
+                <div class="social-icons">
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+                </div>
+            </div>
+
+            <div>
+                <h3>EXPLORE</h3>
+                <a href="pages/rent.html">Rent Fashion</a>
+                <a href="pages/resell.html">Resell Fashion</a>
+                <a href="#categories">Categories</a>
+                <a href="#trending">Trending</a>
+            </div>
+
+            <div>
+                <h3>MY ACCOUNT</h3>
+                <a href="pages/login.html">Login</a>
+                <a href="pages/signup.html">Sign Up</a>
+                <a href="pages/wishlist.html">Wishlist</a>
+                <a href="pages/cart.html">My Bookings</a>
+                <a href="pages/cart.html">My Orders</a>
+            </div>
+
+            <div class="footer-links">
+    <h3>HELP & SUPPORT</h3>
+
+    <a href="pages/contact.html">Contact Us</a>
+    <a href="index.html#how-it-works">How It Works</a>
+    <a href="pages/faqs.html">FAQs</a>
+    <a href="pages/privacy-policy.html">Privacy Policy</a>
+    <a href="pages/terms.html">Terms & Conditions</a>
+</div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 LuxeLoop. All Rights Reserved.</p>
+            <p>Fashion. Reimagined. Responsibly.</p>
+        </div>
+
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="../js/script.js"></script>
+
+    <script>
+
+        // GET PRODUCT ID FROM URL
+
+        const params = new URLSearchParams(window.location.search);
+
+        const productId = params.get("id");
+
+        const product = products[productId];
+
+        if (!product) {
+
+            document.querySelector(".product-detail-container").innerHTML =
+                "<h2>Product not found. Please return to the Rent page.</h2>";
+
+        } else {
+
+            // DISPLAY PRODUCT INFORMATION
+
+            document.getElementById("productName").textContent =
+                product.name;
+
+            document.getElementById("productCategory").textContent =
+                product.category;
+
+            document.getElementById("productPrice").textContent =
+                product.price.toLocaleString("en-IN");
+
+            document.getElementById("mainProductImage").src =
+                product.image;
+
+            document.getElementById("mainProductImage").alt =
+                product.name;
+
+            document.getElementById("aboutCategory").textContent =
+                product.category;
+
+            document.getElementById("aboutMaterial").textContent =
+                product.material;
+
+            document.getElementById("aboutFit").textContent =
+                product.fit;
+
+            document.getElementById("aboutSleeve").textContent =
+                product.sleeve;
+
+            document.getElementById("aboutDescription").textContent =
+                product.description;
+
+
+            // PRODUCT THUMBNAILS
+
+            ["thumbnail1", "thumbnail2", "thumbnail3"].forEach(id => {
+
+                const thumbnail = document.getElementById(id);
+
+                thumbnail.src = product.image;
+                thumbnail.alt = product.name;
+
+                thumbnail.addEventListener("click", function() {
+
+                    document.getElementById("mainProductImage").src =
+                        product.image;
+
+                    document.querySelectorAll(".detail-thumbnails img")
+                        .forEach(img => img.classList.remove("active-thumbnail"));
+
+                    thumbnail.classList.add("active-thumbnail");
+
+                });
+
+            });
+
+
+            // COLOUR OPTIONS
+
+            let selectedColor = product.colors[0];
+
+            const colorContainer =
+                document.getElementById("colorOptions");
+
+            const colorCodes = {
+                Black: "#171717",
+                White: "#ffffff",
+                Brown: "#795548",
+                Yellow: "#e8c547",
+                Blue: "#315a94",
+                Pink: "#e7a6b9",
+                Red: "#a52235",
+                Green: "#668c68",
+                Grey: "#999999",
+                Burgundy: "#642238",
+                Silver: "#c0c0c0",
+                Gold: "#c9a34b"
+            };
+
+            function showColors() {
+
+                colorContainer.innerHTML = "";
+
+                product.colors.forEach(color => {
+
+                    const button = document.createElement("button");
+
+                    button.type = "button";
+                    button.className = "color-circle";
+
+                    button.style.background =
+                        colorCodes[color] || "#cccccc";
+
+                    button.title = color;
+                    button.setAttribute("aria-label", color);
+
+                    if (color === selectedColor) {
+                        button.classList.add("selected-color");
+                    }
+
+                    button.addEventListener("click", function() {
+
+                        selectedColor = color;
+
+                        document.getElementById("selectedColorText")
+                            .textContent = color;
+
+                        showColors();
+
+                    });
+
+                    colorContainer.appendChild(button);
+
+                });
+
+                document.getElementById("selectedColorText")
+                    .textContent = selectedColor;
+
+            }
+
+            showColors();
+
+
+            // SIZE SELECTION
+
+            let selectedSize = "";
+
+            document.querySelectorAll(".size-options button")
+                .forEach(button => {
+
+                    button.addEventListener("click", function() {
+
+                        document.querySelectorAll(".size-options button")
+                            .forEach(btn => btn.classList.remove("selected-size"));
+
+                        this.classList.add("selected-size");
+
+                        selectedSize = this.dataset.size;
+
+                    });
+
+                });
+
+
+            // ADD TO BAG
+
+            document.getElementById("addToBagBtn")
+                .addEventListener("click", function() {
+
+                    if (!selectedSize) {
+
+                        document.getElementById("detailMessage")
+                            .textContent = "Please select a size first.";
+
+                        return;
+
+                    }
+
+                    const cartItem = {
+                        id: productId,
+                        name: product.name,
+                        price: product.price,
+                        image: product.image,
+                        size: selectedSize,
+                        color: selectedColor,
+                        quantity: 1
+                    };
+
+                    let cart = JSON.parse(
+                        localStorage.getItem("luxeloopCart") || "[]"
+                    );
+
+                    cart.push(cartItem);
+
+                    localStorage.setItem(
+                        "luxeloopCart",
+                        JSON.stringify(cart)
+                    );
+
+                    document.getElementById("detailMessage")
+                        .textContent = "Product added to your bag successfully!";
+
+                });
+
+
+            // WISHLIST
+
+            document.getElementById("wishlistBtn")
+                .addEventListener("click", function() {
+
+                    let wishlist = JSON.parse(
+                        localStorage.getItem("luxeloopWishlist") || "[]"
+                    );
+
+                    const exists = wishlist.some(
+                        item => item.id === productId
+                    );
+
+                    if (!exists) {
+
+                        wishlist.push({
+                            id: productId,
+                            name: product.name,
+                            price: product.price,
+                            image: product.image
+                        });
+
+                        localStorage.setItem(
+                            "luxeloopWishlist",
+                            JSON.stringify(wishlist)
+                        );
+
+                        document.getElementById("detailMessage")
+                            .textContent = "Added to wishlist!";
+
+                    } else {
+
+                        document.getElementById("detailMessage")
+                            .textContent = "Already in your wishlist.";
+
+                    }
+
+                });
+
+
+            // ABOUT PRODUCT ACCORDION
+
+            document.getElementById("aboutToggle")
+                .addEventListener("click", function() {
+
+                    document.getElementById("aboutContent")
+                        .classList.toggle("show-about");
+
+                });
+
+        }
+
+    </script>
+
+</body>
+</html>

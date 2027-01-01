@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Resell Fashion | LuxeLoop</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        GIVE YOUR FASHION A SECOND LIFE
+    </div>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="logo">
+            <a href="index.html">LUXE<span>LOOP</span></a>
+            <small>FASHION REDEFINED</small>
+        </div>
+
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search outfits, brands, designers...">
+            <button id="searchBtn" aria-label="Search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+        </div>
+
+        <div class="header-icons">
+            <a href="pages/login.html" aria-label="Account">
+                <i class="fa-regular fa-user"></i>
+            </a>
+            <a href="pages/wishlist.html" aria-label="Wishlist">
+                 <i class="fa-regular fa-heart"></i>
+            </a>
+
+            <a href="pages/cart.html" aria-label="Shopping bag">
+                 <i class="fa-solid fa-bag-shopping"></i>
+            </a>
+        </div>
+
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a class="active" href="index.html">HOME</a></li>
+            <li><a href="#rent">RENT</a></li>
+            <li><a href="#resell">RESELL</a></li>
+            <li><a href="#categories">CATEGORIES</a></li>
+            <li><a href="#trending">TRENDING</a></li>
+            <li><a href="#how-it-works">HOW IT WORKS</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+            <li><a href="pages/login.html">LOGIN</a></li>
+        </ul>
+
+    </nav>
+
+
+    <!-- RESELL HERO SECTION -->
+<section class="resell-banner">
+
+    <div class="resell-content">
+
+        <p class="section-subtitle">PRE-LOVED. RE-LOVED.</p>
+
+        <h1>Give Your Wardrobe<br>A Second Life</h1>
+
+        <p>
+            Sell the clothes you no longer wear and discover
+            unique pre-loved fashion at amazing prices.
+        </p>
+
+        <a href="#sell-form" class="product-btn">
+            START SELLING
+        </a>
+
+    </div>
+
+    <div class="resell-image">
+        <img src="../images/hero%20page.avif"
+             alt="LuxeLoop pre-loved fashion collection">
+    </div>
+
+</section>
+
+
+    <!-- Why Resell Section -->
+    <section class="section-padding resell-benefits">
+
+        <div class="section-heading">
+            <p class="section-subtitle">WHY CHOOSE LUXELOOP?</p>
+            <h2>Fashion That Goes Further</h2>
+            <p>Make room for new styles while giving old favourites a new home.</p>
+        </div>
+
+        <div class="benefits">
+
+            <div class="benefit-card">
+                <i class="fa-solid fa-shirt"></i>
+                <h3>Give Clothes a New Life</h3>
+                <p>Help your pre-loved outfits find someone who will love them.</p>
+            </div>
+
+            <div class="benefit-card">
+                <i class="fa-solid fa-wallet"></i>
+                <h3>Earn from Your Closet</h3>
+                <p>List clothes you no longer need and set your own selling price.</p>
+            </div>
+
+            <div class="benefit-card">
+                <i class="fa-solid fa-leaf"></i>
+                <h3>Choose Sustainable Fashion</h3>
+                <p>Encourage reuse and make fashion more thoughtful.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Pre-loved Collection -->
+    <section class="section-padding">
+
+        <div class="section-heading">
+            <p class="section-subtitle">LOVE IT AGAIN</p>
+            <h2>Explore Pre-Loved Fashion</h2>
+            <p>Discover something special from someone else's wardrobe.</p>
+        </div>
+
+        <div class="product-grid">
+
+            <!-- Product 1 -->
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="../images/tube%20top.webp" alt="Slit Mesh Tube Top">
+                </div>
+
+                <div class="product-info">
+                    <h3>Slit Mesh Tube Top</h3>
+                    <p>Trendy statement top with a stylish mesh design.</p>
+                    <p class="product-price">₹671</p>
+                    <button class="product-btn" data-product="Elegant Party Dress">
+                        ADD TO BAG
+                    </button>
+                </div>
+            </article>
+
+
+            <!-- Product 2 -->
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="../images/green%20kurta.png" alt="Pastel Green Y2K Suit Set">
+                </div>
+
+                <div class="product-info">
+                    <h3>Pastel Green Y2K Suit Set</h3>
+                    <p>Elegant pastel ethnic wear with a modern touch.</p>
+                    <p class="product-price">₹899</p>
+                    <button class="product-btn" data-product="Classic Fashion Top">
+                        ADD TO BAG
+                    </button>
+                </div>
+            </article>
+
+
+            <!-- Product 3 -->
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="../images/co%20ord%20sets.webp" alt="Grey Satin Co-ord Set">
+                </div>
+
+                <div class="product-info">
+                    <h3>Elegant Grey Satin Co-ord Set</h3>
+                    <p>Premium satin co-ord set with a sophisticated and elegant finish.</p>
+                    <p class="product-price">₹1,499</p>
+                    <button class="product-btn" data-product="Trendy Co-ord Set">
+                        ADD TO BAG
+                    </button>
+                </div>
+            </article>
+
+
+            <!-- Product 4 -->
+            <article class="product-card">
+                <div class="product-image">
+                    <img src="../images/black%20jacket.webp"
+             alt="Button Mandarin Collar Straight Sleeve Faux Leather Jacket">
+                </div>
+
+                <div class="product-info">
+                    <h3>Button Mandarin Collar Straight Sleeve Faux Leather Jacket</h3>
+                    <p>Classic black faux leather jacket with a refined collar and button detailing.</p>
+                    <p class="product-price">₹2,548</p>
+                    <button class="product-btn" data-product="Beautiful Evening Gown">
+                        ADD TO BAG
+                    </button>
+                </div>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- How Reselling Works -->
+    <section class="section-padding resell-steps">
+
+        <div class="section-heading">
+            <p class="section-subtitle">SELL WITH EASE</p>
+            <h2>How Reselling Works</h2>
+        </div>
+
+        <div class="steps-grid">
+
+            <div class="step-card">
+                <span>01</span>
+                <h3>Upload Your Item</h3>
+                <p>Add a picture and details about the clothes you want to sell.</p>
+            </div>
+
+            <div class="step-card">
+                <span>02</span>
+                <h3>Set Your Price</h3>
+                <p>Choose a selling price that works for you.</p>
+            </div>
+
+            <div class="step-card">
+                <span>03</span>
+                <h3>Find a Buyer</h3>
+                <p>Let someone discover and purchase your pre-loved fashion.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+     LUXELOOP - SELL YOUR STYLE
+========================================= -->
+
+<section class="sell-section" id="sell-form">
+
+    <div class="sell-heading">
+        <p class="section-subtitle">YOUR STYLE DESERVES ANOTHER CHANCE</p>
+        <h2>Sell Your Style.</h2>
+        <p>
+            Give your favourite pieces a new home.
+            Upload your outfit, share its details and list it with LuxeLoop.
+        </p>
+    </div>
+
+    <div class="sell-container">
+
+        <!-- LEFT SIDE - SELLING INFORMATION -->
+        <div class="sell-intro">
+
+            <span class="sell-tag">THE LUXELOOP RESELL EDIT</span>
+
+            <h2>
+                One Closet.<br>
+                Endless Stories.
+            </h2>
+
+            <p>
+                That dress you wore once? The outfit sitting in your wardrobe?
+                Someone else might love it just as much as you did.
+            </p>
+
+            <div class="sell-perks">
+
+                <div class="sell-perk">
+                    <i class="fa-solid fa-camera"></i>
+                    <div>
+                        <h3>Show Your Style</h3>
+                        <p>Upload clear photos of your pre-loved pieces.</p>
+                    </div>
+                </div>
+
+                <div class="sell-perk">
+                    <i class="fa-solid fa-tag"></i>
+                    <div>
+                        <h3>Name Your Price</h3>
+                        <p>Choose the selling price for your item.</p>
+                    </div>
+                </div>
+
+                <div class="sell-perk">
+                    <i class="fa-solid fa-heart"></i>
+                    <div>
+                        <h3>Pass It On</h3>
+                        <p>Give your clothes another chance to be loved.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="sell-note">
+                <i class="fa-solid fa-recycle"></i>
+                <span>Wear it. Love it. Pass it on.</span>
+            </div>
+
+        </div>
+
+
+        <!-- RIGHT SIDE - LISTING FORM -->
+        <div class="sell-form-card">
+
+            <div class="form-top">
+                <div>
+                    <p class="section-subtitle">LET'S GET STARTED</p>
+                    <h2>List Your Clothes</h2>
+                    <p>Tell us a little about your piece.</p>
+                </div>
+
+                <i class="fa-solid fa-shirt form-icon"></i>
+            </div>
+
+
+            <form id="resellForm">
+
+                <!-- PHOTO UPLOAD -->
+                <label class="form-label">Upload Your Photos</label>
+
+                <label for="itemPhotos" class="upload-area">
+
+                    <div class="upload-icon">
+                        <i class="fa-solid fa-cloud-arrow-up"></i>
+                    </div>
+
+                    <h3>Drop your photos here</h3>
+
+                    <p>or click to browse your device</p>
+
+                    <span>JPG, PNG or WEBP · Maximum 5 MB per photo</span>
+
+                    <input
+                        type="file"
+                        id="itemPhotos"
+                        accept="image/jpeg,image/png,image/webp"
+                        multiple
+                        required>
+
+                </label>
+
+                <div id="imagePreview" class="image-preview"></div>
+
+
+                <!-- ITEM DETAILS -->
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="sellerName">Your Name</label>
+                        <input
+                            type="text"
+                            id="sellerName"
+                            placeholder="Enter your name"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="itemName">Item Name</label>
+                        <input
+                            type="text"
+                            id="itemName"
+                            placeholder="e.g. Satin Mini Dress"
+                            required>
+                    </div>
+
+                </div>
+
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="itemCategory">Category</label>
+
+                        <select id="itemCategory" required>
+                            <option value="">Choose category</option>
+                            <option value="Dresses">Dresses</option>
+                            <option value="Tops">Tops</option>
+                            <option value="Bottoms">Bottoms</option>
+                            <option value="Western Wear">Western Wear</option>
+                            <option value="Co-ord Sets">Co-ord Sets</option>
+                            <option value="Ethnic Wear">Ethnic Wear</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="itemCondition">Condition</label>
+
+                        <select id="itemCondition" required>
+                            <option value="">Choose condition</option>
+                            <option value="Like New">Like New</option>
+                            <option value="Gently Used">Gently Used</option>
+                            <option value="Good Condition">Good Condition</option>
+                        </select>
+                    </div>
+
+                </div>
+
+
+                <div class="form-group">
+                    <label for="itemPrice">Your Selling Price (₹)</label>
+
+                    <input
+                        type="number"
+                        id="itemPrice"
+                        placeholder="Enter your price"
+                        min="1"
+                        required>
+                </div>
+
+
+                <div class="form-group">
+                    <label for="itemDescription">Product Description</label>
+
+                    <textarea
+                        id="itemDescription"
+                        rows="4"
+                        placeholder="Tell buyers about the colour, size, style and details of your item..."
+                        required></textarea>
+                </div>
+
+
+                <button type="submit" class="sell-submit-btn">
+                    SUBMIT YOUR LISTING
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+                <p class="form-disclaimer">
+                    <i class="fa-solid fa-lock"></i>
+                    Your listing details are only used for this demo.
+                </p>
+
+                <div id="listingMessage" aria-live="polite"></div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer" id="contact">
+
+        <div class="footer-grid">
+
+            <div class="footer-about">
+                <div class="logo footer-logo">
+                    <a href="index.html">LUXE<span>LOOP</span></a>
+                    <small>FASHION REDEFINED</small>
+                </div>
+
+                <p>
+                    Redefining fashion through rental and resale.
+                    Wear what you love, share what you own.
+                </p>
+
+                <div class="social-icons">
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+                </div>
+            </div>
+
+            <div>
+                <h3>EXPLORE</h3>
+                <a href="pages/rent.html">Rent Fashion</a>
+                <a href="pages/resell.html">Resell Fashion</a>
+                <a href="#categories">Categories</a>
+                <a href="#trending">Trending</a>
+            </div>
+
+            <div>
+                <h3>MY ACCOUNT</h3>
+                <a href="pages/login.html">Login</a>
+                <a href="pages/signup.html">Sign Up</a>
+                <a href="pages/wishlist.html">Wishlist</a>
+                <a href="pages/cart.html">My Bookings</a>
+                <a href="pages/cart.html">My Orders</a>
+            </div>
+
+            <div class="footer-links">
+    <h3>HELP & SUPPORT</h3>
+
+    <a href="pages/contact.html">Contact Us</a>
+    <a href="index.html#how-it-works">How It Works</a>
+    <a href="pages/faqs.html">FAQs</a>
+    <a href="pages/privacy-policy.html">Privacy Policy</a>
+    <a href="pages/terms.html">Terms & Conditions</a>
+</div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 LuxeLoop. All Rights Reserved.</p>
+            <p>Fashion. Reimagined. Responsibly.</p>
+        </div>
+
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
+
+
+    <!-- JavaScript -->
+    <script src="../js/script.js"></script>
+
+    <script>
+    const resellForm = document.getElementById("resellForm");
+    const itemPhotos = document.getElementById("itemPhotos");
+    const imagePreview = document.getElementById("imagePreview");
+    const listingMessage = document.getElementById("listingMessage");
+
+    let selectedFiles = [];
+
+    // Display selected photos
+    itemPhotos.addEventListener("change", function () {
+
+        const newFiles = Array.from(this.files);
+
+        const validFiles = newFiles.filter(file => {
+            return file.type.startsWith("image/") &&
+                   file.size <= 5 * 1024 * 1024;
+        });
+
+        if (validFiles.length !== newFiles.length) {
+            alert("Please select image files under 5 MB each.");
+        }
+
+        selectedFiles = validFiles;
+
+        showPreviews();
+        this.value = "";
+    });
+
+
+    function showPreviews() {
+
+        imagePreview.innerHTML = "";
+
+        selectedFiles.forEach((file, index) => {
+
+            const reader = new FileReader();
+
+            reader.onload = function (event) {
+
+                const previewItem = document.createElement("div");
+                previewItem.className = "preview-item";
+
+                const image = document.createElement("img");
+                image.src = event.target.result;
+                image.alt = "Selected clothing photo";
+
+                const removeButton = document.createElement("button");
+                removeButton.type = "button";
+                removeButton.className = "remove-preview";
+                removeButton.innerHTML = "&times;";
+                removeButton.setAttribute("aria-label", "Remove photo");
+
+                removeButton.addEventListener("click", function () {
+                    selectedFiles.splice(index, 1);
+                    showPreviews();
+                });
+
+                previewItem.appendChild(image);
+                previewItem.appendChild(removeButton);
+
+                imagePreview.appendChild(previewItem);
+            };
+
+            reader.readAsDataURL(file);
+        });
+    }
+
+
+    // Submit listing
+    resellForm.addEventListener("submit", function (event) {
+
+        event.preventDefault();
+
+        if (selectedFiles.length === 0) {
+            alert("Please upload at least one photo of your clothing item.");
+            return;
+        }
+
+        const itemName = document.getElementById("itemName").value;
+
+        listingMessage.style.color = "#56734d";
+
+        listingMessage.innerHTML =
+            '<i class="fa-solid fa-circle-check"></i> ' +
+            '"' + itemName.replace(/[&<>"']/g, "") +
+            '" has been added to your sample listing!';
+
+        resellForm.reset();
+
+        selectedFiles = [];
+        imagePreview.innerHTML = "";
+
+    });
+</script>
+
+</body>
+</html>

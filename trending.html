@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trending Fashion | LuxeLoop</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #fff;
+            color: #171717;
+        }
+
+        .trending-header {
+            text-align: center;
+            padding: 65px 20px 35px;
+        }
+
+        .trending-header span {
+            color: #c92846;
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 3px;
+        }
+
+        .trending-header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 43px;
+            margin: 18px 0 10px;
+        }
+
+        .trending-header p {
+            color: #777;
+            font-size: 15px;
+        }
+
+        .trend-section {
+            padding: 45px 6%;
+        }
+
+        .trend-heading {
+            font-family: 'Playfair Display', serif;
+            font-size: 30px;
+            margin-bottom: 8px;
+        }
+
+        .trend-description {
+            color: #777;
+            margin-bottom: 30px;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 22px;
+        }
+
+        .product-card {
+            background: #fff;
+            overflow: hidden;
+            border: 1px solid #eee;
+            transition: .3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,.08);
+        }
+
+        .product-image {
+            height: 340px;
+            overflow: hidden;
+            background: #f5f5f5;
+        }
+
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .product-info {
+            padding: 18px;
+        }
+
+        .product-info h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 18px;
+            margin: 0 0 10px;
+        }
+
+        .product-info p {
+            font-size: 13px;
+            color: #777;
+            line-height: 1.6;
+        }
+
+        .product-price {
+            color: #c92846 !important;
+            font-size: 16px !important;
+            font-weight: bold;
+            margin: 15px 0;
+        }
+
+        .product-btn {
+            display: block;
+            text-align: center;
+            text-decoration: none;
+            background: #171717;
+            color: white;
+            padding: 13px;
+            font-size: 11px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            transition: .3s;
+        }
+
+        .product-btn:hover {
+            background: #c92846;
+        }
+
+        .trend-divider {
+            border: none;
+            border-top: 1px solid #eee;
+            margin: 15px 6%;
+        }
+
+        @media (max-width: 900px) {
+            .product-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 500px) {
+            .product-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .trending-header h1 {
+                font-size: 32px;
+            }
+
+            .product-image {
+                height: 380px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- PAGE HEADING -->
+<!-- HEADER -->
+    <header class="header">
+
+        <div class="logo">
+            <a href="index.html">LUXE<span>LOOP</span></a>
+            <small>FASHION REDEFINED</small>
+        </div>
+
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search outfits, brands, designers...">
+            <button id="searchBtn" aria-label="Search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+        </div>
+
+        <div class="header-icons">
+            <a href="pages/login.html" aria-label="Account">
+                <i class="fa-regular fa-user"></i>
+            </a>
+            <a href="pages/wishlist.html" aria-label="Wishlist">
+                 <i class="fa-regular fa-heart"></i>
+            </a>
+
+            <a href="pages/cart.html" aria-label="Shopping bag">
+                 <i class="fa-solid fa-bag-shopping"></i>
+            </a>
+        </div>
+
+    </header>
+  
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a class="active" href="index.html">HOME</a></li>
+            <li><a href="#rent">RENT</a></li>
+            <li><a href="#resell">RESELL</a></li>
+            <li><a href="#categories">CATEGORIES</a></li>
+            <li><a href="#trending">TRENDING</a></li>
+            <li><a href="#how-it-works">HOW IT WORKS</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+            <li><a href="pages/login.html">LOGIN</a></li>
+        </ul>
+
+    </nav>
+
+
+<!-- =================================
+     STREET STYLE - 4 PRODUCTS
+================================= -->
+
+<section class="trend-section" id="street-style">
+
+    <h2 class="trend-heading">Street Style</h2>
+    <p class="trend-description">
+        Everyday fashion with a bold and modern twist.
+    </p>
+
+    <div class="product-grid">
+
+        <article class="product-card">
+            <div class="product-image">
+                <img src="../images/black%20halter%20neck%20top.webp"
+                     alt="Black Halter Neck Top">
+            </div>
+            <div class="product-info">
+                <h3>Black Halter Neck Top</h3>
+                <p>Bold and trendy outfit for a confident street look.</p>
+                <p class="product-price">₹1,192 / day</p>
+                <a href="rent.html" class="product-btn">RENT NOW</a>
+            </div>
+        </article>
+
+        <article class="product-card">
+            <div class="product-image">
+                <img src="../images/checked%20skirt.webp"
+                         alt="Checked Draped Maxi Asymmetric Skirt">
+            </div>
+            <div class="product-info">
+                <h3>Checked Draped Maxi Asymmetric Skirt</h3>
+                 <p>Elegant checked skirt with a flattering draped design.</p>
+                <p class="product-price">₹799 <span>/ day</span></p>
+                <a href="rent.html" class="product-btn">RENT NOW</a>
+            </div>
+        </article>
+
+        <article class="product-card">
+            <div class="product-image">
+                <img src="../images/black%20jacket.webp" alt="Button Mandarin Collar Straight Sleeve Faux Leather Jacket">
+            </div>
+            <div class="product-info">
+                <h3>Button Mandarin Collar Faux Leather Jacket</h3>
+                <p>Elegant black jacket with a structured collar and button detailing.</p>
+                <p class="product-price">₹2,548 / day</p>
+                <a href="rent.html" class="product-btn">RENT NOW</a>
+            </div>
+        </article>
+
+        <article class="product-card">
+            <div class="product-image">
+                <img src="../images/patchwork%20pants.webp"
+                         alt="Patchwork Straight Leg Pants">
+            </div>
+            <div class="product-info">
+                <h3>Patchwork Straight Leg Pants</h3>
+                <p>Unique patchwork detailing with a relaxed straight-leg fit.</p>
+                 <p class="product-price">₹899 <span>/ day</span></p>
+                <a href="rent.html" class="product-btn">RENT NOW</a>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+
+<hr class="trend-divider">
+
+
+<!-- =================================
+     LUXURY LOOKS - 4 PRODUCTS
+================================= -->
+
+<section class="trend-section" id="luxury-looks">
+
+    <h2 class="trend-heading">Luxury Looks</h2>
+    <p class="trend-description">
+        Elegant occasion wear and sophisticated designer styles.
+    </p>
+
+    <div class="product-grid">
+
+        <article class="product-card">
+            <div class="product-image">
+                <img src="../images/blush%20pink%20sequin%20saree.png" 
+                alt="Blush Pink Sequin Saree">
+            </div>
+            <div class="product-info">
+                <h3>Blush Pink Sequin Saree</h3>
+                <p>Beautiful traditional elegance with luxurious detailing.</p>
+                <p class="product-price">₹1,099 / day</p>
+                <a href="rent.html" class="product-btn">RENT NOW</a>
+            </div>
+        </article>
+
+        <article class="product-card">
+            <div class="product-image">
+                <img src="../images/luxury%20party%20outfits.webp"
+             alt="Lace-Trimmed Bodycon Dress">
+            </div>
+            <div class="product-info">
+                <h3>Lace-Trimmed Bodycon Dress</h3>
+                <p>Glamorous outfit perfect for party occasions.</p>
+                <p class="product-price">₹1,690 <span>/ day</span></p>
+                <a href="rent.html" class="product-btn">RENT NOW</a>
+            </div>
+        </article>
+
+        <article class="product-card">
+            <div class="product-image">
+                <img src="../images/blue%20lehenga.jpg" alt="Blue Lehenga">
+            </div>
+            <div class="product-info">
+                <h3>Blue Lehenga</h3>
+                <p>Beautiful traditional outfit for festive occasions.</p>
+                <p class="product-price">₹2,999 <span>/ day</span></p>
+                <a href="rent.html" class="product-btn">RENT NOW</a>
+            </div>
+        </article>
+
+        <article class="product-card">
+            <div class="product-image">
+                <img src="../images/cocktail%20dress.webp"
+                         alt="Sequinned halter bodycon maxi cocktail dress">
+            </div>
+            <div class="product-info">
+                <h3>Sequinned Halter Bodycon Maxi Cocktail Dress</h3>
+                <p>Smooth satin finish for a sophisticated look.</p>
+                <p class="product-price">₹1,436 / day</p>
+                <a href="rent.html" class="product-btn">RENT NOW</a>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+
+<hr class="trend-divider">
+
+
+<!-- =================================
+     MINIMAL FASHION - 4 PRODUCTS
+================================= -->
+
+<section class="trend-section" id="minimal-fashion">
+
+    <h2 class="trend-heading">Minimal Fashion</h2>
+    <p class="trend-description">
+        Simple silhouettes, neutral colours and timeless elegance.
+    </p>
+
+    <div class="product-grid">
+
+        <article class="product-card">
+            <div class="product-image">
+                <img src="../images/v-neck%20co-ord%20set.webp" 
+                alt="Grey V-Neck Co-ord Set">
+            </div>
+            <div class="product-info">
+                <h3>Neutral Co-ord Set</h3>
+                <p>Trendy checked matching outfit with a stylish V-neck design.</p>
+                <p class="product-price">₹1,899 / day</p>
+                <a href="rent.html" class="product-btn">RENT NOW</a>
+            </div>
+        </article>
+
+        <article class="product-card">
+            <div class="product-image">
+                <img src="../images/textured%20shirt.webp" 
+                alt="Textured Tapered Collar Fitted Sleeve Shirt"> 
+            </div>
+            <div class="product-info">
+                <h3>Textured Tapered Collar Fitted Sleeve Shirt</h3>
+                <p>Elegant textured shirt perfect for smart casual occasions.</p>
+                <p class="product-price">₹699 / day</p>
+                <a href="rent.html" class="product-btn">RENT NOW</a>
+            </div>
+        </article>
+
+        <article class="product-card">
+            <div class="product-image">
+                <img src="../images/black-top.webp"
+                         alt="Black elegant top ">
+            </div>
+            <div class="product-info">
+                <h3>Classic Casual Top</h3>
+                <p>Simple and versatile style for everyday fashion.</p>
+                <p class="product-price">₹399 / day</p>
+                <a href="rent.html" class="product-btn">RENT NOW</a>
+            </div>
+        </article>
+
+        <article class="product-card">
+            <div class="product-image">
+                <img src="../images/luxeloop-dress-w700.webp"
+                         alt="Elegant yellow polka dot dress">
+            </div>
+            <div class="product-info">
+                <h3>Elegant Yellow Polka Dot Dress</h3>
+                <p>Elegant and timeless outfit for special occasions.</p>
+                <p class="product-price">₹1,499 / day</p>
+                <a href="rent.html" class="product-btn">RENT NOW</a>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+    <footer class="footer" id="contact">
+
+        <div class="footer-grid">
+
+            <div class="footer-about">
+                <div class="logo footer-logo">
+                    <a href="index.html">LUXE<span>LOOP</span></a>
+                    <small>FASHION REDEFINED</small>
+                </div>
+
+                <p>
+                    Redefining fashion through rental and resale.
+                    Wear what you love, share what you own.
+                </p>
+
+                <div class="social-icons">
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+                </div>
+            </div>
+
+            <div>
+                <h3>EXPLORE</h3>
+                <a href="pages/rent.html">Rent Fashion</a>
+                <a href="pages/resell.html">Resell Fashion</a>
+                <a href="#categories">Categories</a>
+                <a href="#trending">Trending</a>
+            </div>
+
+            <div>
+                <h3>MY ACCOUNT</h3>
+                <a href="pages/login.html">Login</a>
+                <a href="pages/signup.html">Sign Up</a>
+                <a href="pages/wishlist.html">Wishlist</a>
+                <a href="pages/cart.html">My Bookings</a>
+                <a href="pages/cart.html">My Orders</a>
+            </div>
+
+            <div class="footer-links">
+    <h3>HELP & SUPPORT</h3>
+
+    <a href="pages/contact.html">Contact Us</a>
+    <a href="index.html#how-it-works">How It Works</a>
+    <a href="pages/faqs.html">FAQs</a>
+    <a href="pages/privacy-policy.html">Privacy Policy</a>
+    <a href="pages/terms.html">Terms & Conditions</a>
+</div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 LuxeLoop. All Rights Reserved.</p>
+            <p>Fashion. Reimagined. Responsibly.</p>
+        </div>
+
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="js/script.js"></script>
+
+
+</body>
+</html>
